@@ -1,0 +1,7 @@
+streamlit>=1.44,<2
+pandas>=2.2,<3
+numpy>=1.26,<3
+scipy>=1.14,<2
+scikit-learn>=1.6,<2
+torch>=2.6,<3
+altair>=5.5,<6

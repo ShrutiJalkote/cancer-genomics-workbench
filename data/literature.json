@@ -1,0 +1,110 @@
+[
+  {
+    "id": "P01",
+    "title": "scGPT",
+    "topic": "Single-cell",
+    "year": 2024,
+    "summary": "Cui et al. trained a generative transformer on a large collection of single-cell profiles. The paper evaluates cell-type annotation, batch and modality integration, and gene-network inference using learned expression representations.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38409223/",
+    "keywords": "scRNA-seq scATAC-seq transcriptomics cell embeddings single cell transformer"
+  },
+  {
+    "id": "P02",
+    "title": "Geneformer",
+    "topic": "Single-cell",
+    "year": 2023,
+    "summary": "Theodoris et al. pretrain Geneformer on rank-ordered single-cell expression profiles. They evaluate transfer learning for network biology tasks when labeled datasets are small.",
+    "url": "https://www.nature.com/articles/s41586-023-06139-9",
+    "keywords": "single cell rank value gene networks transfer learning transcriptome"
+  },
+  {
+    "id": "P03",
+    "title": "scKGBERT",
+    "topic": "Single-cell",
+    "year": 2025,
+    "summary": "Li et al. combine a single-cell expression encoder with a protein interaction encoder built using STRING. The paper compares representations for gene annotation and downstream predictions.",
+    "url": "https://link.springer.com/article/10.1186/s13059-025-03862-6",
+    "keywords": "single cell transcriptomics knowledge graph PPI gene network Gaussian cross attention"
+  },
+  {
+    "id": "P04",
+    "title": "scFoundation",
+    "topic": "Single-cell",
+    "year": 2024,
+    "summary": "Hao et al. describe a single-cell model that incorporates read depth during self-supervised training. The paper evaluates cell representation, annotation, and drug-response prediction tasks.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38844628/",
+    "keywords": "single cell transcriptomics read depth normalization embeddings IC50"
+  },
+  {
+    "id": "P05",
+    "title": "CancerGPT",
+    "topic": "Multi-omics",
+    "year": 2024,
+    "summary": "Li et al. cast drug-pair synergy prediction in cancer cell lines as a text classification problem. Their few-shot experiments test transfer to tissues with limited data.",
+    "url": "https://arxiv.org/abs/2304.10946",
+    "keywords": "drug combination synergy cell line few shot pharmaceutical model"
+  },
+  {
+    "id": "P06",
+    "title": "PRISM multi-omics survival modelling",
+    "topic": "Multi-omics",
+    "year": 2025,
+    "summary": "Nguyen and Vafaee describe a workflow that combines multi-omics data with survival outcomes. Feature selection and resampling help assess which prognostic markers recur across fits.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41120506/",
+    "keywords": "survival prognosis TCGA biomarker bootstrapping methylation microRNA copy number SCNA c-index"
+  },
+  {
+    "id": "P07",
+    "title": "OmicsFusionNet",
+    "topic": "Multi-omics",
+    "year": 2026,
+    "summary": "Ghaleb et al. compare machine learning and neural approaches for the integration of multiple TCGA omics layers. Their experiments examine cancer classification and staging across combinations of assays.",
+    "url": "https://www.sciencedirect.com/science/article/pii/S1687157X25001830",
+    "keywords": "omics fusion RNA-seq methylation SVM feature selection subtype classifier tumor stage"
+  },
+  {
+    "id": "P08",
+    "title": "Large language models for tumor genomic interpretation",
+    "topic": "Variants",
+    "year": 2026,
+    "summary": "Yu et al. report conference results for distinguishing tumor-somatic variants from clonal hematopoiesis, classifying oncogenic variants, and inferring tumor types from genomic panels.",
+    "url": "https://aacrjournals.org/cancerres/article/86/7_Supplement/4100/779508/Abstract-4100-Large-language-models-for-tumor",
+    "keywords": "somatic mutation clonal hematopoiesis CH VUS AACR GENIE OncoKB benchmark"
+  },
+  {
+    "id": "P09",
+    "title": "TITAN whole-slide foundation model",
+    "topic": "Pathology",
+    "year": 2025,
+    "summary": "Ding et al. pair whole-slide image representations with pathology text. Their evaluation includes slide classification and retrieval across image and text inputs.",
+    "url": "https://arxiv.org/abs/2411.19666",
+    "keywords": "histopathology WSI morphology slide vision language image embeddings retrieval"
+  },
+  {
+    "id": "P10",
+    "title": "Novel computational and AI models in cancer research",
+    "topic": "Multi-omics",
+    "year": 2025,
+    "summary": "Liu et al. review computational methods in cancer research, including multimodal learning, analysis of biological networks, and biomarker discovery.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39796743/",
+    "keywords": "systems biology federated learning RNA deconvolution PPI immuno oncology"
+  },
+  {
+    "id": "P11",
+    "title": "AI-HOPE-RTK-RAS",
+    "topic": "Conversational AI",
+    "year": 2025,
+    "summary": "Yang et al. present a conversational interface for exploring colorectal cancer cohorts. The system maps research questions to analyses over harmonized genomic and clinical data from resources such as TCGA and cBioPortal.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40868090/",
+    "keywords": "cohort natural language to code odds ratio Kaplan Meier survival RTK RAS alterations"
+  },
+  {
+    "id": "P12",
+    "title": "Retrieval-augmented generation in oncology",
+    "topic": "Conversational AI",
+    "year": 2026,
+    "summary": "Thaker et al. review retrieval-augmented generation in oncology, discussing how retrieval can supply source evidence and where evaluation, privacy, and human oversight remain necessary.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42305950/",
+    "keywords": "RAG LLM chatbot grounded citations provenance abstention vector retrieval"
+  }
+]
